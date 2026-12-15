@@ -17,7 +17,7 @@ Tickets are stored in your browser only. Clearing site data removes them, and th
 
 ## Run it
 
-You need Node.js 18 or newer.
+You need Node.js 20.19 or newer on the 20 line, or 22.12 or newer. These are the versions Vite 8 supports.
 
 ```
 npm install
